@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="pagina.js" defer></script>
+    <script src="sprite.js" defer></script>
+</head>
+<body onload="startGame()">
+   
+    <div id="gameContainer">
+        <div class="controls">
+            <div class="row">
+                <button id="moveup" onclick="moveup()">Su</button>
+            </div>
+           
+            <div class="row">
+                <button id="moveleft" onclick="moveleft()">Sinistra</button>
+                <button id="moveright" onclick="moveright()">Destra</button>
+            </div>
+            <div class="row">
+                <button id="movedown" onclick="movedown()">Giù</button>
+            </div>
+        </div>
+    </div>
+   
+</body>
+</html>
